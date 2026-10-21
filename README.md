@@ -14,7 +14,7 @@ I primarily work with **Java, PHP, and Go**, with strong experience in **Spring 
 
 ## ⚡ About Me
 
-* 🧑‍💻 **7+ years** of professional software engineering experience
+* 🧑‍💻 **8+ years** of professional software engineering experience
 * 🏗️ Designing and operating **microservice architectures**
 * ✈️ Building **travel, hotel booking, and OTA platforms**
 * 📡 Experience handling **large-scale IoT and vehicle telemetry**
