@@ -4,7 +4,7 @@
 
 I build backend systems that hold up under real load.
 
-I'm a **Senior Backend Engineer and Tech Lead** with **7+ years of experience** architecting, developing, and operating scalable backend systems, microservices, IoT telemetry platforms, and travel/OTA solutions.
+I'm a **Senior Backend Engineer and Tech Lead** with **8+ years of experience** architecting, developing, and operating scalable backend systems, microservices, IoT telemetry platforms, and travel/OTA solutions.
 
 My work spans from **database design and backend services to Kubernetes clusters, CI/CD pipelines, monitoring, and production operations**.
 
